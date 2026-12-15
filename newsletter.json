@@ -1,5 +1,17 @@
 [
   {
+    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+    "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+    "date": "15 Dec 2026"
+  },
+  {
+    "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+    "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "date": "14 Dec 2026"
+  },
+  {
     "title": "A grounding conversation on what AI is not changing | Jeff Patton",
     "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
     "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
@@ -34,17 +46,5 @@
     "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
     "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
     "date": "07 Dec 2026"
-  },
-  {
-    "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-    "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-    "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
-    "date": "07 Dec 2026"
-  },
-  {
-    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-    "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-    "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
-    "date": "06 Dec 2026"
   }
 ]
